@@ -1,0 +1,191 @@
+configVersion: 1.0.0
+componentName: pic32cx_bz2_devsupport
+coreVersion: 5.8.3
+device: WBZ451
+library: []
+dependency:
+- dependencyPackage: class com.microchip.mcc.harmony.HarmonyModule
+  name: pic32cx_bz2_devsupport
+  type: module
+  version: ''
+- dependencyPackage: ''
+  name: wireless_pic32cxbz_wbz
+  type: package
+  version: v1.6.0
+customDataClassName: com.microchip.utils_mh3.utils.persistence.CustomModuleData
+data:
+  attachments:
+    children:
+    - children:
+      - attributes:
+          id: PIC32CX_BZ2_WolfCrypt_Dependency
+        children:
+        - children:
+          - attributes:
+              id: targetComponentID
+            children:
+            - type: Value
+              value: lib_wolfcrypt
+            type: String
+          - attributes:
+              id: targetAttachmentID
+            children:
+            - type: Value
+              value: lib_wolfcrypt
+            type: String
+          type: Attributes
+        type: DirectDependency
+      type: Attachments
+    type: pic32cx_bz2_devsupport
+  elementPosition:
+    attributes:
+      id: __ROOTVIEW
+    children:
+    - children:
+      - attributes:
+          id: pic32cx_bz2_devsupport
+          x: '579'
+          y: '568'
+        type: ElementPosition
+      type: ElementPositions
+    type: ComponentGraph
+  symbols:
+    FREERTOS_CONFIG_PATH:
+      attributes:
+        id: FREERTOS_CONFIG_PATH
+      children:
+      - children:
+        - attributes:
+            id: pic32cx_bz2_devsupport
+            value: config/default/FreeRTOSConfig.h/
+          type: Dynamic
+        type: Values
+      type: String
+    PDS_LOADED:
+      attributes:
+        id: PDS_LOADED
+      children:
+      - children:
+        - attributes:
+            id: pic32cx_bz2_devsupport
+            value: 'true'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    WSS_ENABLE_MODE:
+      attributes:
+        id: WSS_ENABLE_MODE
+      children:
+      - children:
+        - attributes:
+            id: pic32cx_bz2_devsupport
+            value: WSS_ENABLE_BLE
+          type: Dynamic
+        type: Values
+      type: String
+    AUTO_LOAD_PDS:
+      attributes:
+        id: AUTO_LOAD_PDS
+      children:
+      - children:
+        - attributes:
+            id: pic32cx_bz2_devsupport
+            value: 'true'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    CUSTOM_ANT_ENABLE:
+      attributes:
+        id: CUSTOM_ANT_ENABLE
+      children:
+      - children:
+        - attributes:
+            id: pic32cx_bz2_devsupport
+            value: 'false'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    APP_IDLE_TASK_H:
+      attributes:
+        id: APP_IDLE_TASK_H
+      children:
+      - children:
+        - attributes:
+            id: enabled
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      type: File
+    APP_IDLE_TASK_C:
+      attributes:
+        id: APP_IDLE_TASK_C
+      children:
+      - children:
+        - attributes:
+            id: enabled
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      type: File
+    APP_USER_EDITS_C:
+      attributes:
+        id: APP_USER_EDITS_C
+      children:
+      - children:
+        - attributes:
+            id: enabled
+          children:
+          - type: Value
+            value: 'true'
+          type: Boolean
+        type: Attributes
+      type: File
+    BLE_PTA_SUPPORTED:
+      attributes:
+        id: BLE_PTA_SUPPORTED
+      children:
+      - children:
+        - attributes:
+            id: pic32cx_bz2_devsupport
+            value: 'false'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    BLESTACK_LOADED:
+      attributes:
+        id: BLESTACK_LOADED
+      children:
+      - children:
+        - attributes:
+            id: pic32cx_bz2_devsupport
+            value: 'true'
+          type: Dynamic
+        type: Values
+      type: Boolean
+    STACK_RETENTION_RAM:
+      attributes:
+        id: STACK_RETENTION_RAM
+      children:
+      - children:
+        - attributes:
+            id: pic32cx_bz2_devsupport
+            value: '1024'
+          type: Dynamic
+        type: Values
+      type: Integer
+    DEVICE_CHECON_PFMWS:
+      attributes:
+        id: DEVICE_CHECON_PFMWS
+      children:
+      - children:
+        - attributes:
+            id: pic32cx_bz2_devsupport
+            value: '1'
+          type: Dynamic
+        type: Values
+      type: Integer
+  userData: {}

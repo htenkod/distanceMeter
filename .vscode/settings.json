@@ -1,0 +1,26 @@
+{
+    "mplab.clangd.arguments": [
+        "--compile-commands-dir=${workspaceFolder}\\_build\\DistanceMeter\\default"
+    ],
+    "mplab.clangd.path": "c:\\Program Files\\Microchip\\xc32\\v4.60\\bin\\xc32-clangd.exe",
+    "memory-inspector.debugTypes": [
+        "arm-debugger",
+        "embedded-debug",
+        "gdb",
+        "mplab-core-da"
+    ],
+    "mplab.project.workspace.removeDeletedSourceFiles": "Always",
+    "files.associations": {
+        "app_ble.h": "c",
+        "ble.h": "c",
+        "osal_freertos_extend.h": "c",
+        "definitions.h": "c",
+        "app.h": "c",
+        "plib_gpio.h": "c",
+        "app_ble_handler.h": "c",
+        "framework_defs.h": "c",
+        "bt_sys.h": "c",
+        "crypto.h": "c",
+        "ble_gap.h": "c"
+    }
+}

@@ -1,0 +1,5 @@
+D:/work/microchip/wbz451/DistanceMeter/_build/DistanceMeter/default/CMakeFiles/DistanceMeter_default_default_XC32_compile.dir
+D:/work/microchip/wbz451/DistanceMeter/_build/DistanceMeter/default/CMakeFiles/DistanceMeter_default_image__Ctt_a_3.dir
+D:/work/microchip/wbz451/DistanceMeter/_build/DistanceMeter/default/CMakeFiles/DistanceMeter_default_Bin2Hex.dir
+D:/work/microchip/wbz451/DistanceMeter/_build/DistanceMeter/default/CMakeFiles/edit_cache.dir
+D:/work/microchip/wbz451/DistanceMeter/_build/DistanceMeter/default/CMakeFiles/rebuild_cache.dir
